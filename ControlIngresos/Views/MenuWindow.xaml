@@ -1,0 +1,36 @@
+<Window x:Class="ControlIngresos.Views.MenuWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Control de Ingresos - Menú Principal" Height="420" Width="520"
+        WindowStartupLocation="CenterScreen">
+    <DockPanel>
+        <Menu DockPanel.Dock="Top">
+            <MenuItem Header="_Operaciones">
+                <MenuItem Header="_Ingresos" Click="MenuIngresos_Click"/>
+                <MenuItem Header="_Salida" Click="MenuSalida_Click"/>
+            </MenuItem>
+            <MenuItem Header="_Mantenimientos">
+                <MenuItem Header="_Conductores" Click="MenuConductores_Click"/>
+                <MenuItem Header="_Transportistas" Click="MenuTransportistas_Click"/>
+                <MenuItem Header="Ca_miones" Click="MenuCamiones_Click"/>
+                <MenuItem Header="_Productos" Click="MenuProductos_Click"/>
+            </MenuItem>
+            <MenuItem Header="_Reportes">
+                <MenuItem Header="_Cargas" Click="MenuReporteCargas_Click"/>
+                <MenuItem Header="_Ingresos" Click="MenuReporteIngresos_Click"/>
+                <MenuItem Header="_Salidas" Click="MenuReporteSalidas_Click"/>
+            </MenuItem>
+            <MenuItem Header="_Salir" Click="MenuSalir_Click"/>
+        </Menu>
+
+        <Grid>
+            <StackPanel VerticalAlignment="Center" HorizontalAlignment="Center">
+                <TextBlock Text="Sistema de Control de Ingresos y Salidas"
+                           FontSize="22" FontWeight="Bold" HorizontalAlignment="Center"/>
+                <TextBlock Text="Seleccione una opción del menú superior"
+                           FontSize="14" Foreground="Gray"
+                           HorizontalAlignment="Center" Margin="0,10,0,0"/>
+            </StackPanel>
+        </Grid>
+    </DockPanel>
+</Window>

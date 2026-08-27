@@ -1,0 +1,32 @@
+<Window x:Class="ControlIngresos.Views.ConductorRegistroWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Registro de Conductores" Height="360" Width="420"
+        WindowStartupLocation="CenterScreen">
+    <Grid Margin="16">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="Auto"/>
+        </Grid.RowDefinitions>
+
+        <TextBlock Grid.Row="0" Text="Registro de Conductores" FontSize="18" FontWeight="Bold" Margin="0,0,0,10"/>
+
+        <StackPanel Grid.Row="1">
+            <Label Content="Nombre del Conductor:"/>
+            <TextBox x:Name="TxtNombreConductor"/>
+
+            <Label Content="Licencia:"/>
+            <TextBox x:Name="TxtLicencia"/>
+
+            <Label Content="Transporte:"/>
+            <TextBox x:Name="TxtTransporte"/>
+        </StackPanel>
+
+        <StackPanel Grid.Row="2" Orientation="Horizontal" HorizontalAlignment="Right" Margin="0,10,0,0">
+            <Button Content="Guardar" Click="BtnGuardar_Click"/>
+            <Button Content="Ver Lista" Click="BtnVerLista_Click"/>
+            <Button Content="Cerrar" Click="BtnCerrar_Click"/>
+        </StackPanel>
+    </Grid>
+</Window>

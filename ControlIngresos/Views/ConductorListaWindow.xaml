@@ -1,0 +1,22 @@
+<Window x:Class="ControlIngresos.Views.ConductorListaWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Lista de Conductores" Height="420" Width="520"
+        WindowStartupLocation="CenterScreen">
+    <Grid Margin="16">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+        </Grid.RowDefinitions>
+
+        <TextBlock Grid.Row="0" Text="Lista de Conductores" FontSize="18" FontWeight="Bold" Margin="0,0,0,10"/>
+
+        <DataGrid x:Name="DgConductores" Grid.Row="1" AutoGenerateColumns="False" IsReadOnly="True">
+            <DataGrid.Columns>
+                <DataGridTextColumn Header="Nombre Conductor" Binding="{Binding NombreConductor}" Width="*"/>
+                <DataGridTextColumn Header="Licencia" Binding="{Binding Licencia}" Width="*"/>
+                <DataGridTextColumn Header="Transporte" Binding="{Binding Transporte}" Width="*"/>
+            </DataGrid.Columns>
+        </DataGrid>
+    </Grid>
+</Window>

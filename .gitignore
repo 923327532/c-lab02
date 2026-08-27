@@ -1,0 +1,93 @@
+# ------------------------------------------------------------
+# Visual Studio / .NET (WPF) - Archivos que NO deben subirse
+# ------------------------------------------------------------
+
+# --- Compilación / artefactos de build (.NET) ---
+[Bb]in/
+[Oo]bj/
+[Dd]ebug/
+[Rr]elease/
+[Dd]ebugPublic/
+[Rr]eleases/
+x64/
+x86/
+[Ww][Ii][Nn]32/
+[Aa][Rr][Mm]/
+[Aa][Rr][Mm]64/
+*.user
+*.exe
+*.pdb
+*.dll
+
+# --- Visual Studio ---
+.vs/
+.idea/
+.vscode/
+[Tt]est[Rr]esult*/
+[Rr]esults/
+*.suo
+*.user
+*.sln.docstates
+*.vssscc
+*.suo
+*.userosscache
+*.sln.docstates
+*.ncb
+*.opendb
+*.opendb.journal
+.vsconfig/
+.vscode/
+
+# --- Proyecto C++ (lab02 / x64) ---
+lab02/x64/
+lab02/Debug/
+lab02/Release/
+lab02/*.recipe
+lab02*.tlog
+x64/
+*.vcxproj.user
+
+# --- Paquetes y dependencias ---
+packages/
+*.nupkg
+node_modules/
+jspm_packages/
+bower_components/
+
+# --- Bases de datos locales / config ---
+*.mdf
+*.ldf
+appsettings.Development.json
+appsettings.Production.json
+*.sql
+local.settings.json
+
+# --- Logs y archivos temporales ---
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.idea/
+.lib/
+*.tmp
+*.temp
+*~
+*.bak
+*.swp
+.Trash-*
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# --- Archivos de usuario / config sensibles ---
+*.user
+*.suo
+*.pfx
+*.snk
+*.config.user
+appsettings.user.json
+# secretos y variables de entorno
+*.env
+.env.*
+!*.env.example

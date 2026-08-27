@@ -1,0 +1,49 @@
+<Window x:Class="ControlIngresos.Views.TransportistaWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Mantenimiento de Transportistas" Height="480" Width="560"
+        WindowStartupLocation="CenterScreen">
+    <Grid Margin="16">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+        </Grid.RowDefinitions>
+
+        <TextBlock Grid.Row="0" Text="Mantenimiento de Transportistas" FontSize="18" FontWeight="Bold" Margin="0,0,0,10"/>
+
+        <Grid Grid.Row="1">
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="*"/>
+                <ColumnDefinition Width="*"/>
+                <ColumnDefinition Width="*"/>
+            </Grid.ColumnDefinitions>
+            <StackPanel Grid.Column="0">
+                <Label Content="Razón Social:"/>
+                <TextBox x:Name="TxtRazonSocial"/>
+            </StackPanel>
+            <StackPanel Grid.Column="1">
+                <Label Content="RUC:"/>
+                <TextBox x:Name="TxtRuc"/>
+            </StackPanel>
+            <StackPanel Grid.Column="2">
+                <Label Content="Contacto:"/>
+                <TextBox x:Name="TxtContacto"/>
+            </StackPanel>
+        </Grid>
+
+        <StackPanel Grid.Row="2" Orientation="Horizontal" HorizontalAlignment="Right" Margin="0,10,0,10">
+            <Button Content="Agregar" Click="BtnAgregar_Click"/>
+            <Button Content="Cerrar" Click="BtnCerrar_Click"/>
+        </StackPanel>
+
+        <DataGrid x:Name="DgTransportistas" Grid.Row="3" AutoGenerateColumns="False" IsReadOnly="True">
+            <DataGrid.Columns>
+                <DataGridTextColumn Header="Razón Social" Binding="{Binding RazonSocial}" Width="*"/>
+                <DataGridTextColumn Header="RUC" Binding="{Binding Ruc}" Width="*"/>
+                <DataGridTextColumn Header="Contacto" Binding="{Binding Contacto}" Width="*"/>
+            </DataGrid.Columns>
+        </DataGrid>
+    </Grid>
+</Window>
